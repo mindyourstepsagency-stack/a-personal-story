@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Wellness score rules live in src/lib/wellness.ts with tests in src/test/wellness.test.ts; why: keep evaluation thresholds testable and in one place.
+- Shared header/footer in src/components/site/layout.tsx, mounted in __root.tsx; why: one layout for all pages.
